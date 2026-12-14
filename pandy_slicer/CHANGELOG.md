@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.4
+
+- Bambu Studio 02.09.02.65.
+- The add-on starts again on Home Assistant installs where it couldn't read its options or run Bambu Studio
+  (`Permission denied` in the log). Thanks to override80.
+
 ## 1.5.3
 
 - Minimal or script-generated 3MF projects that name Bambu presets in `project_settings.config` without carrying every
